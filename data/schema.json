@@ -1,0 +1,42 @@
+{
+  "repo": "global-instant-ramen-ratings-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "ramen-ratings.parquet",
+      "rows": 2580,
+      "bytes": 40487,
+      "columns": [
+        {
+          "column": "Review #",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Brand",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Style",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Stars",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Top Ten",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
